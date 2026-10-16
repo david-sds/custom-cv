@@ -85,6 +85,8 @@ confirm_fix_menu() {
 view_cv_diff() {
   local resume_data=$1
 
+  echo "$resume_data" >&2
+
   git diff --no-index --color "$ROOT_DIR/resume.yaml" <(echo "$resume_data")
 }
 

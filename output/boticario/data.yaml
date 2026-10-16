@@ -1,0 +1,219 @@
+basics:
+  name: "David Sathler de Siqueira"
+  label: "Desenvolvedor Fullstack"
+  email: "dave.sathler@gmail.com"
+  phone: "+5541999672365"
+  summary: "Desenvolvedor fullstack focado em aplicações mobile e backend com Flutter e Node.js (NestJS, TypeScript). Experiência sólida em arquitetura de software, modelagem de dados (MySQL, PostgreSQL, Prisma ORM) e estratégias de sincronização offline-first. Proficiente em administração de servidores Linux e práticas de DevOps (Docker, CI/CD com GitHub Actions), atuando em todo o ciclo de vida da aplicação, da concepção à produção."
+  location:
+    city: "Curitiba"
+    region: "Paraná"
+    countryCode: "BRA"
+    postalCode: "81630170"
+  profiles:
+    - network: "LinkedIn"
+      username: "david-sds"
+      url: "https://www.linkedin.com/in/david-sds"
+
+    - network: "Github"
+      username: "david-sds"
+      url: "https://www.github.com/david-sds"
+
+work:
+  - name: "Desenvolvedor Fullstack (Empregado part-time)"
+    location: "Fagundez Tecnologia - HOTMILK"
+    startDate: 2026-01-01
+    summary: "Responsável pela consolidação de infraestrutura, migração de CI/CD, integração de LMS com autenticação SSO e desenvolvimento de plugins customizados."
+    highlights:
+      - "Migrei o pipeline de CI/CD do GitLab CI para GitHub Actions, otimizando os fluxos de deploy."
+      - "Integrei o aplicativo Flutter ao backend (Moodle) via APIs REST, com autenticação SSO centralizada via Keycloak."
+      - "Orquestrei o deploy de múltiplos aplicativos (frontend, backend, Moodle, Keycloak) com Docker e Nginx, em ambientes de produção e desenvolvimento."
+      - "Automatizei o provisionamento e a manutenção de servidores Linux com Docker e scripts Bash."
+      - "Configurei jobs automatizados de backup de banco de dados."
+
+  - name: "Desenvolvedor Fullstack (Bolsa de Pesquisa)"
+    location: "Fagundez Tecnologia - HOTMILK"
+    startDate: 2025-01-01
+    endDate: 2025-12-31
+    summary: "Liderei o desenvolvimento fullstack com foco em otimização de performance de backend, logging de auditoria, sistema de permissões e melhorias de UX frontend."
+    highlights:
+      - "Liderei o desenvolvimento fullstack dos módulos frontend (Flutter) e backend (NestJS)."
+      - "Projetei e gerenciei a base de dados MySQL com Prisma ORM, implementando modelos de dados e migrações."
+      - "Otimizei a performance do backend com estratégias de cache, paginação e endpoints com filtros dinâmicos."
+      - "Refatorei o sistema de permissões com controle de acesso granular baseado em papéis (RBAC)."
+      - "Mantive pipeline de CI/CD com GitLab CI e administrei o ambiente de produção com Docker."
+
+  - name: "Desenvolvedor Frontend (Bolsa de Pesquisa)"
+    location: "Fagundez Tecnologia - HOTMILK"
+    startDate: 2023-05-01
+    endDate: 2024-12-31
+    summary: "Estabeleci a arquitetura frontend em Flutter e desenvolvi módulos principais como autenticação, onboarding, gestão de projetos e relatórios."
+    highlights:
+      - "Liderei a arquitetura frontend do aplicativo Flutter, definindo estrutura de projeto e biblioteca de componentes reutilizáveis."
+      - "Migrei o sistema de rotas para GoRouter com navegação declarativa e rota protegida."
+      - "Construí módulos CRUD completos integrados a APIs REST, com tratamento de erros, retry e atualizações otimistas de UI."
+      - "Implementei fluxo de autenticação multiusuário com controle por papéis, recuperação de senha e gestão de perfil."
+
+  - name: "Desenvolvedor Fullstack (Estágio)"
+    location: "Videnci - Remoto"
+    startDate: 2021-12-01
+    endDate: 2022-12-01
+    summary: "Desenvolvimento fullstack em equipe ágil com foco em sistemas de formulários dinâmicos, debugging de backend legado em Java e sincronização de documentos."
+    highlights:
+      - "Resolvi problemas de sincronização de documentos com CouchDB, incluindo sincronização offline-first, resolução de conflitos e replicação."
+      - "Desenvolvi interfaces responsivas para web e mobile com Vue.js (framework Quasar)."
+      - "Trabalhei em equipe ágil remota aplicando Scrum, code review e testes automatizados."
+      - "Corrigi problemas no sistema de geração dinâmica de formulários e implementei operações CRUD em backend legado."
+
+education:
+  - studyType: "Mestrado"
+    area: "Engenharia de Software (Incompleto)"
+    institution: "Pontifícia Universidade Católica do Paraná"
+    startDate: 2024-01-01
+    endDate: 2025-06-30
+    courses:
+      - "Micro-frontends"
+      - "Acessibilidade"
+      - "Code Smells"
+      - "Anti-patterns"
+      - "Refatoração"
+      - "Análise Estática"
+
+  - studyType: "Bacharelado"
+    area: "Sistemas de Informação"
+    institution: "Pontifícia Universidade Católica do Paraná"
+    startDate: 2020-01-01
+    endDate: 2023-12-31
+    courses:
+      - "Estruturas de Dados"
+      - "Modelagem de Dados"
+      - "Programação Orientada a Objetos"
+      - "Arquitetura de Software"
+      - "Análise de Software"
+
+  - studyType: "Estudos Online"
+    area: "Matemática e Ciência da Computação"
+    institution: "Khan Academy"
+    startDate: 2017-01-01
+    endDate: 2020-06-30
+    courses:
+      - "Matemática"
+      - "Lógica de Programação"
+
+projects:
+  - name: "Notion Clone"
+    url: "https://github.com/david-sds/notion_clone"
+    description: "Aplicação fullstack offline-first de gerenciamento de documentos com arquitetura de sincronização em tempo real."
+    highlights:
+      - "Projetei sistema de sincronização offline-first com pushes com debounce e retry automático."
+      - "Construí camada de persistência local com Drift (SQLite), fila de operações e rastreamento de estado de sincronização."
+      - "Desenvolvi API REST com NestJS (TypeScript) com endpoint de sincronização baseado em operações."
+      - "Criei frontend Flutter multiplataforma (Web, Android, Linux) com arquitetura MVVM e gerenciamento de estado com Provider."
+      - "Modelei banco PostgreSQL com Prisma ORM e containerizei o ambiente de desenvolvimento com Docker Compose."
+    technologies:
+      - "NestJS"
+      - "Flutter"
+      - "TypeScript"
+      - "Dart"
+      - "PostgreSQL"
+      - "Prisma ORM"
+      - "Drift (SQLite)"
+      - "Docker"
+      - "Freezed"
+      - "GoRouter"
+      - "Provider"
+
+  - name: "Hyper Focus Frontend"
+    url: "https://github.com/hyper-focus-adhd/hyper-focus-frontend"
+    description: "Frontend de plataforma de apoio ao TDAH com rede social, gerenciamento de tarefas e recursos em tempo real."
+    highlights:
+      - "Configurei deploy com Firebase Hosting e pipeline de CI/CD com GitHub Actions (preview em PR e deploy no merge)."
+      - "Integrei chat em tempo real com Socket.io e gerenciamento de estado com Redux Toolkit."
+      - "Construí SPA em React 18 com Vite, incluindo testes de acessibilidade."
+      - "Implementei testes de autoatendimento de TDAH com histórico e visualização de resultados."
+    technologies:
+      - "React"
+      - "Vite"
+      - "Redux Toolkit"
+      - "Socket.io"
+      - "Firebase Hosting"
+      - "GitHub Actions"
+      - "Axios"
+
+  - name: "Dotfiles"
+    url: "https://github.com/david-sds/dotfiles"
+    description: "Configuração de ambiente de desenvolvimento pessoal para Neovim, Tmux e ferramentas de linha de comando."
+    highlights:
+      - "Construí configuração modular de Neovim em Lua com LSP para 15+ linguagens e coleção de snippets customizados."
+      - "Configurei Tmux com vim motions, atalhos customizados e integração com lazygit."
+      - "Automatizei a instalação com scripts de symlink entre múltiplas máquinas."
+      - "Integrei assistentes de IA (OpenCode, Codex e Claude Code) com configuração baseada em permissões."
+    technologies:
+      - "Neovim"
+      - "Lua"
+      - "Tmux"
+      - "Bash"
+      - "Alacritty"
+      - "LazyGit"
+      - "OpenCode"
+      - "Codex"
+      - "Claude Code"
+
+skills:
+  - name: "Idiomas"
+    keywords:
+      - "Português (Nativo)"
+      - "Inglês (Avançado)"
+      - "Francês (Básico)"
+      - "Japonês (Básico)"
+
+  - name: "Linguagens de programação"
+    keywords:
+      - "TypeScript"
+      - "JavaScript"
+      - "Dart"
+      - "SQL"
+      - "PHP"
+      - "Java"
+
+  - name: "Frontend"
+    keywords:
+      - "Flutter"
+      - "Vue.js"
+      - "Quasar Framework"
+      - "GoRouter"
+      - "Freezed"
+      - "Provider"
+      - "MobX"
+      - "Axios"
+
+  - name: "Backend"
+    keywords:
+      - "NestJS"
+      - "Node.js"
+      - "REST API"
+      - "JWT"
+      - "Keycloak"
+      - "SSO"
+      - "bcrypt"
+
+  - name: "Bancos de dados"
+    keywords:
+      - "PostgreSQL"
+      - "MySQL"
+      - "Prisma ORM"
+      - "SQLite"
+      - "CouchDB"
+      - "Firestore Database"
+
+  - name: "DevOps & Ferramentas"
+    keywords:
+      - "Docker"
+      - "Docker Compose"
+      - "Linux"
+      - "Nginx"
+      - "Git"
+      - "GitHub Actions"
+      - "GitLab CI"
+      - "CI/CD"
+      - "Firebase Hosting"
+      - "Cloudflare R2"

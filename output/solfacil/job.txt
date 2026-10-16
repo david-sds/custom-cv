@@ -1,0 +1,65 @@
+Sobre a Solfácil
+
+Líder de mercado com mais de 6 anos de atuação no segmento de Energia Solar, somos um time que está transformando o futuro da energia solar no Brasil e buscamos pessoas que acreditam no poder da inovação e do impacto positivo.
+
+Se você se move pela curiosidade, tem sede de aprendizado e quer crescer em um ambiente dinâmico, aqui pode ser o seu lugar!
+
+Nossa energia está focada em atrair talentos que querem transformar o mercado: pessoas dedicadas, que vão além, entregam resultados excepcionais e contribuem para um mundo mais sustentável.
+
+Atuação no modelo remoto.
+
+Como será sua jornada
+
+Como Pessoa Engenheira Fullstack, você fará parte da Jornada Fintech Solar, atuando na evolução dos produtos e sistemas que suportam a jornada de financiamento solar da Solfácil.
+
+Você trabalhará em parceria com Engenharia, Produto e outras áreas do negócio, contribuindo na construção e evolução das nossas soluções técnicas, desde a definição da abordagem até a implementação.
+
+Este é um papel hands-on, no qual esperamos participação ativa no desenvolvimento de novas soluções, melhorias e evoluções da plataforma, contribuindo também para discussões técnicas, desenho de soluções e decisões de arquitetura.
+
+Buscamos uma pessoa que utilize IA como ferramenta de apoio ao desenvolvimento, acelerando atividades como codificação, testes, investigação e documentação, mantendo pensamento crítico, revisão humana e responsabilidade sobre as soluções implementadas. Decisões de arquitetura, desenho da solução e definições técnicas devem continuar sendo orientadas pelo contexto e julgamento técnico do time.
+
+Hard Skills
+
+    Domínio de Python, Vue.js e React; 
+    Experiência no desenvolvimento e consumo de APIs REST e/ou GraphQL; 
+    Conhecimento em bancos de dados relacionais e não relacionais, como PostgreSQL e MongoDB; 
+    Experiência com testes automatizados: unitários, integração e/ou E2E; 
+    Conhecimento de versionamento de código com Git; 
+    Capacidade de compreender requisitos e transformá-los em soluções técnicas sustentáveis e de fácil manutenção. 
+
+Soft Skills
+
+    Capacidade de mapear e estruturar soluções com pensamento crítico e analítico; 
+    Habilidade para abstrair problemas complexos e propor soluções estruturadas; 
+    Proatividade, autonomia e adaptabilidade; 
+    Boa comunicação e colaboração com pessoas de Engenharia, Produto e demais áreas; 
+    Curiosidade e disposição para aprender, experimentar novas tecnologias e compartilhar conhecimento; 
+    Senso de responsabilidade sobre a qualidade e os impactos das soluções desenvolvidas. 
+
+O que você vai encontrar por aqui
+
+️ Saldo mensal no cartão Caju;
+
+Plano de Saúde SulAmerica extensivo a dependentes, com ótima rede credenciada, reembolso e consultas online;
+
+Plano Odontológico SulAmerica extensivo a dependentes;
+
+Gympass, e você escolhe seu plano para academias, estúdios de pilates, crossfit e mais;
+
+TelaVita, para cuidar da sua saúde mental com psicoterapia online;
+
+Vidalink, que proporciona descontos e subsídio em medicamentos, além de acesso a produtos saudáveis com descontos;
+
+Incentivo educacional pelo parceiro Único Skill;
+
+‍‍ Licença parental de 180 dias para mamães e 20 dias para papais se dedicarem à chegada de seu/sua bebê.
+
+Nossas redes sociais
+
+Site: https://solfacil.com.br
+
+Blog: https://blog.solfacil.com.br/
+
+Instagram: https://instagram.com/solfacil/
+
+LinkedIn: https://linkedin.com/company/solfacil/
