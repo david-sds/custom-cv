@@ -8,9 +8,10 @@ mkdir -p "$SKILLS_DIR"
 for skill in "${SOURCE_DIR}"/skills/*/; do
   SKILL_NAME="$(basename "$skill")"
   [ -f "$skill/SKILL.md" ] || continue
-  ln -sfn "$skill" "${SKILLS_DIR}/${SKILL_NAME}"
-  echo "Installed ${SKILL_NAME}"
+  ln -s "$skill" "${SKILLS_DIR}/${SKILL_NAME}" 2>/dev/null
+  [[ "$?" -eq 0 ]] && echo "$SKILL_NAME installed!"
 done
 
 mkdir -p "$HOME/.local/bin"
-ln -s "$SOURCE_DIR/scripts/run.sh" "$HOME/.local/bin/ccv"
+ln -s "$SOURCE_DIR/scripts/run.sh" "$HOME/.local/bin/ccv" 2>/dev/null
+[[ "$?" -eq 0 ]] && echo "cvv installed!"
