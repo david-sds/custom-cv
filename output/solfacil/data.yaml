@@ -1,0 +1,197 @@
+basics:
+  name: "David Sathler de Siqueira"
+  label: "Fullstack Developer"
+  email: "dave.sathler@gmail.com"
+  phone: "+5541999672365"
+  summary: "Fullstack Developer with experience building web and mobile applications with Vue.js and React, and back-end development with NestJS and Java. Strong hands-on work developing and consuming REST APIs, data modeling with PostgreSQL and MySQL, automated testing, and CI/CD practices with Git. Focused on turning requirements into sustainable, easy-to-maintain technical solutions, using AI to support coding, testing, and documentation while keeping human review and technical judgment in charge."
+  location:
+    city: "Curitiba"
+    region: "Paraná"
+    countryCode: "BRA"
+    postalCode: "81630170"
+  profiles:
+    - network: "LinkedIn"
+      username: "david-sds"
+      url: "https://www.linkedin.com/in/david-sds"
+
+    - network: "Github"
+      username: "david-sds"
+      url: "https://www.github.com/david-sds"
+
+work:
+  - name: "Fullstack Developer (Part-time employee)"
+    location: "Fagundez Tecnologia - HOTMILK"
+    startDate: 2026-01-01
+    summary: "Responsible for infrastructure consolidation, CI/CD migration, LMS integration with SSO authentication, and custom plugin development."
+    highlights:
+      - "Migrated the CI/CD pipeline from GitLab CI to GitHub Actions, streamlining deployment workflows."
+      - "Orchestrated multi-app deployment (frontend, backend, Moodle, Keycloak) with Docker and Nginx across production and development environments."
+      - "Integrated the Flutter app with the Moodle REST API for data synchronization, and migrated authentication to Keycloak SSO."
+      - "Automated Linux server provisioning and maintenance with Docker and Bash scripts, including scheduled database backups."
+
+  - name: "Fullstack Developer (Research Grant)"
+    location: "Fagundez Tecnologia - HOTMILK"
+    startDate: 2025-01-01
+    endDate: 2025-12-31
+    summary: "Led full-stack development with focus on back-end performance, audit logging, permissions system, and frontend UX improvements."
+    highlights:
+      - "Led full-stack development across frontend (Flutter) and backend (NestJS) modules."
+      - "Optimized back-end performance with caching strategies, pagination, and dynamic filtering endpoints."
+      - "Refactored the permissions system with granular role-based access control and implemented HTTP audit logging via interceptors."
+      - "Designed and managed the MySQL database with Prisma ORM, handling data models and migrations."
+
+  - name: "Frontend Developer (Research Grant)"
+    location: "Fagundez Tecnologia - HOTMILK"
+    startDate: 2023-05-01
+    endDate: 2024-12-31
+    summary: "Defined the Flutter frontend architecture and developed core feature modules: authentication, onboarding, project management, and reporting."
+    highlights:
+      - "Established the initial frontend architecture with Flutter, creating the project structure and a reusable component library."
+      - "Integrated back-end REST APIs with error handling, retry logic, and optimistic UI updates."
+      - "Implemented multi-profile authentication with role-based access, plus paginated lists with search, filter caching, and skeleton loading states."
+
+  - name: "Fullstack Developer (Internship)"
+    location: "Videnci - Remoto"
+    startDate: 2021-12-01
+    endDate: 2022-12-01
+    summary: "Full-stack development in an agile team with focus on dynamic form systems, legacy Java debugging, and document synchronization."
+    highlights:
+      - "Worked in a remote agile team applying Scrum practices, code review, and automated testing."
+      - "Developed responsive interfaces for web and mobile platforms using Vue.js (Quasar Framework)."
+      - "Debugged legacy Java back-end and resolved document synchronization issues with CouchDB, including conflict resolution and replication."
+
+education:
+  - studyType: "Master's Degree"
+    area: "Software Engineering (Incomplete)"
+    institution: "Pontifícia Universidade Católica do Paraná"
+    startDate: 2024-01-01
+    endDate: 2025-06-30
+    courses:
+      - "Micro-frontends"
+      - "Refactoring"
+      - "Static Analysis"
+      - "Code Smells and Anti-patterns"
+
+  - studyType: "Bachelor's Degree"
+    area: "Information Systems"
+    institution: "Pontifícia Universidade Católica do Paraná"
+    startDate: 2020-01-01
+    endDate: 2023-12-31
+    courses:
+      - "Data Modeling"
+      - "Software Architecture"
+      - "Data Structures"
+      - "Object-Oriented Programming"
+
+  - studyType: "Online Studies"
+    area: "Mathematics and Computer Science"
+    institution: "Khan Academy"
+    startDate: 2017-01-01
+    endDate: 2020-06-30
+    courses:
+      - "Programming Logic"
+      - "Introduction to Computer Science"
+
+projects:
+  - name: "Notion Clone"
+    url: "https://github.com/david-sds/notion_clone"
+    description: "Full-stack offline-first document management application with real-time sync architecture."
+    highlights:
+      - "Built a REST API with NestJS (TypeScript) featuring document CRUD and an operation-based sync endpoint."
+      - "Implemented an offline-first sync system with debounced pushes and automatic retry."
+      - "Modeled a PostgreSQL database with Prisma ORM and containerized the local dev environment with Docker Compose."
+    technologies:
+      - "NestJS"
+      - "TypeScript"
+      - "PostgreSQL"
+      - "Prisma ORM"
+      - "Docker"
+      - "Flutter"
+
+  - name: "Hyper Focus Frontend"
+    url: "https://github.com/hyper-focus-adhd/hyper-focus-frontend"
+    description: "Frontend for an ADHD assistance platform with social network, task management, and real-time features."
+    highlights:
+      - "Built a React 18 SPA with Vite featuring a forum, task calendar, and board-based notes."
+      - "Implemented real-time chat using Socket.io with Redux state management."
+      - "Configured a CI/CD pipeline with GitHub Actions and Firebase Hosting deployment."
+    technologies:
+      - "React"
+      - "Vite"
+      - "Redux Toolkit"
+      - "Socket.io"
+      - "GitHub Actions"
+      - "Axios"
+
+  - name: "Custom CV"
+    url: "https://github.com/david-sds/custom-cv"
+    description: "AI-powered CLI tool for generating tailored résumés and cover letters from job descriptions."
+    highlights:
+      - "Built an interactive shell workflow that takes job descriptions and generates customized résumés using AI."
+      - "Designed a YAML-based resume schema as single source of truth with a Typst template for PDF compilation."
+      - "Integrated OpenCode CLI for AI-powered resume adaptation with Git diff review before final compilation."
+    technologies:
+      - "Bash"
+      - "YAML"
+      - "Typst"
+      - "OpenCode CLI"
+
+skills:
+  - name: "Languages"
+    keywords:
+      - "Portuguese (Native)"
+      - "English (Advanced)"
+
+  - name: "Programming languages"
+    keywords:
+      - "TypeScript"
+      - "JavaScript"
+      - "Java"
+      - "PHP"
+      - "SQL"
+      - "Dart"
+      - "Bash"
+
+  - name: "Frontend"
+    keywords:
+      - "Vue.js"
+      - "React"
+      - "Quasar Framework"
+      - "Flutter"
+      - "Vite"
+      - "Redux Toolkit"
+      - "React Router"
+      - "Formik"
+      - "Axios"
+      - "Socket.io"
+
+  - name: "Backend"
+    keywords:
+      - "NestJS"
+      - "Node.js"
+      - "REST API"
+      - "JWT"
+      - "Keycloak"
+      - "SSO"
+      - "Symfony"
+      - "Java"
+
+  - name: "Databases"
+    keywords:
+      - "PostgreSQL"
+      - "MySQL"
+      - "Prisma ORM"
+      - "SQLite"
+      - "CouchDB"
+
+  - name: "DevOps & Tools"
+    keywords:
+      - "Git"
+      - "GitHub Actions"
+      - "GitLab CI"
+      - "CI/CD"
+      - "Docker"
+      - "Linux"
+      - "Nginx"
+      - "Automated Testing"
+      - "OpenCode"
